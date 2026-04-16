@@ -1,1 +1,1 @@
-"git版本控制"
+print("Hello, GitHub!")
